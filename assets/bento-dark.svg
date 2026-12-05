@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 208" width="1200" height="208" role="img" aria-label="Anto426-Project Pillars">
+  <defs>
+    <linearGradient id="c-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11141C"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </linearGradient>
+    <linearGradient id="c-bd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9E7FF"/>
+      <stop offset="55%" stop-color="#ECE7FF"/>
+      <stop offset="100%" stop-color="#D6C2FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Apps & Products -->
+  <g transform="translate(0, 4)">
+    <rect x="0.5" y="0.5" width="284" height="198" rx="20" fill="url(#c-bg)" stroke="url(#c-bd)" stroke-width="1.2"/>
+    <rect x="24" y="24" width="42" height="42" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <!-- SF-style layered window icon -->
+    <rect x="35" y="36" width="20" height="18" rx="4" fill="none" stroke="url(#ic)" stroke-width="1.8"/>
+    <line x1="35" y1="42" x2="55" y2="42" stroke="url(#ic)" stroke-width="1.6"/>
+    <text x="24" y="102" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">Apps &amp; Products</text>
+    <text x="24" y="128" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">Mobile, desktop, and web</text>
+    <text x="24" y="148" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">applications built for daily</text>
+    <text x="24" y="168" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">clarity and native speed.</text>
+  </g>
+
+  <!-- Card 2: SDKs & Core -->
+  <g transform="translate(305, 4)">
+    <rect x="0.5" y="0.5" width="284" height="198" rx="20" fill="url(#c-bg)" stroke="url(#c-bd)" stroke-width="1.2"/>
+    <rect x="24" y="24" width="42" height="42" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <!-- SF-style cube/module icon -->
+    <polygon points="45,34 55,39.5 55,50.5 45,56 35,50.5 35,39.5" fill="none" stroke="url(#ic)" stroke-width="1.8" stroke-linejoin="round"/>
+    <polyline points="35,39.5 45,45 55,39.5" fill="none" stroke="url(#ic)" stroke-width="1.6"/>
+    <line x1="45" y1="45" x2="45" y2="56" stroke="url(#ic)" stroke-width="1.6"/>
+    <text x="24" y="102" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">SDKs &amp; Core</text>
+    <text x="24" y="128" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">Shared multiplatform modules,</text>
+    <text x="24" y="148" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">native engines, and reusable</text>
+    <text x="24" y="168" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">building blocks.</text>
+  </g>
+
+  <!-- Card 3: UI & Systems -->
+  <g transform="translate(610, 4)">
+    <rect x="0.5" y="0.5" width="284" height="198" rx="20" fill="url(#c-bg)" stroke="url(#c-bd)" stroke-width="1.2"/>
+    <rect x="24" y="24" width="42" height="42" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <!-- SF-style overlapping glass layers icon -->
+    <polygon points="45,35 56,41 45,47 34,41" fill="none" stroke="url(#ic)" stroke-width="1.8" stroke-linejoin="round"/>
+    <polyline points="34,46.5 45,52.5 56,46.5" fill="none" stroke="url(#ic)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="102" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">UI &amp; Materials</text>
+    <text x="24" y="128" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">Adaptive color systems, glass</text>
+    <text x="24" y="148" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">surfaces, and fluid interface</text>
+    <text x="24" y="168" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">components.</text>
+  </g>
+
+  <!-- Card 4: Tools & Labs -->
+  <g transform="translate(915, 4)">
+    <rect x="0.5" y="0.5" width="284" height="198" rx="20" fill="url(#c-bg)" stroke="url(#c-bd)" stroke-width="1.2"/>
+    <rect x="24" y="24" width="42" height="42" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <!-- SF-style terminal/spark icon -->
+    <polyline points="37,40 43,45 37,50" fill="none" stroke="url(#ic)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="46" y1="50" x2="54" y2="50" stroke="url(#ic)" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="24" y="102" fill="#F5F6FA" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">Tools &amp; Labs</text>
+    <text x="24" y="128" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">Developer utilities, workflows,</text>
+    <text x="24" y="148" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">prototypes, and new ideas</text>
+    <text x="24" y="168" fill="#8E96A8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5">in active exploration.</text>
+  </g>
+</svg>
