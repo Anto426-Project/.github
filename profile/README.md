@@ -20,6 +20,7 @@
 
 <br />
 
+<!-- org-repos:start -->
 <p align="center">
   <a href="https://github.com/Anto426-Project/Liquid-Monet">
     <picture>
@@ -55,6 +56,7 @@
     </picture>
   </a>
 </p>
+<!-- org-repos:end -->
 
 <br />
 
