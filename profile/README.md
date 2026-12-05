@@ -32,19 +32,19 @@
   &nbsp;
   <a href="https://github.com/Anto426-Project/doc-engine-sdk">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-doc-engine-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-doc-engine-light.svg" />
-      <img alt="doc-engine-sdk" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-doc-engine-dark.svg" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-doc-engine-sdk-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-doc-engine-sdk-light.svg" />
+      <img alt="doc-engine-sdk" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-doc-engine-sdk-dark.svg" width="49%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Anto426-Project/uniapp">
+  <a href="https://github.com/orgs/Anto426-Project/repositories?q=archived%3Atrue">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-archive-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-archive-light.svg" />
-      <img alt="UniAPP Suite Archive" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-archive-dark.svg" width="49%" />
+      <img alt="Archive" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/card-archive-dark.svg" width="49%" />
     </picture>
   </a>
   &nbsp;
