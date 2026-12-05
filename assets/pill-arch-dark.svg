@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 36" width="120" height="36" role="img" aria-label="Arch-repo">
+  <rect x="0.75" y="0.75" width="118.5" height="34.5" rx="18" fill="#0E1017" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+  <circle cx="18" cy="18" r="3.5" fill="#A8DAFF"/>
+  <text x="66" y="22.5" text-anchor="middle" fill="#E6EAF4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="500" letter-spacing="-0.1">Arch-repo</text>
+</svg>
