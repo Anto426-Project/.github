@@ -10,16 +10,6 @@
 
 <br />
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/bento-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/bento-light.svg" />
-    <img alt="Anto426-Project Pillars" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/bento-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<br />
-
 <!-- org-repos:start -->
 <p align="center">
   <a href="https://github.com/Anto426-Project/Liquid-Monet">
