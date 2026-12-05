@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://github.com/orgs/Anto426-Project/repositories">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/main/assets/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/main/assets/hero-light.svg" />
-      <img alt="Anto426-Project" src="https://raw.githubusercontent.com/Anto426-Project/.github/main/assets/hero-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/hero-light.svg" />
+      <img alt="Anto426-Project" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/hero-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -12,9 +12,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/main/assets/bento-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/main/assets/bento-light.svg" />
-    <img alt="Anto426-Project Pillars" src="https://raw.githubusercontent.com/Anto426-Project/.github/main/assets/bento-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/bento-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/bento-light.svg" />
+    <img alt="Anto426-Project Pillars" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/bento-dark.svg" width="100%" />
   </picture>
 </div>
 
