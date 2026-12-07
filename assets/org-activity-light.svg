@@ -39,24 +39,23 @@
     <text x="373" y="16" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">5 repos</text>
   </g>
 
-  <text x="54" y="145" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">30</text>
-  <rect x="32" y="152" width="44" height="76" rx="8" fill="url(#bar-v-l)"/>
-  <text x="54" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Mon</text>
-  <text x="128" y="209" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">2</text>
-  <rect x="106" y="216" width="44" height="12" rx="8" fill="url(#bar-v-l)"/>
-  <text x="128" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Tue</text>
-  <text x="202" y="206" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">6</text>
-  <rect x="180" y="213" width="44" height="15" rx="8" fill="url(#bar-v-l)"/>
-  <text x="202" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Wed</text>
-  <text x="276" y="208" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">5</text>
-  <rect x="254" y="215" width="44" height="13" rx="8" fill="url(#bar-v-l)"/>
-  <text x="276" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Thu</text>
+  <text x="54" y="196" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">2</text>
+  <rect x="32" y="203" width="44" height="25" rx="8" fill="url(#bar-v-l)"/>
+  <text x="54" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Tue</text>
+  <text x="128" y="145" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">6</text>
+  <rect x="106" y="152" width="44" height="76" rx="8" fill="url(#bar-v-l)"/>
+  <text x="128" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Wed</text>
+  <text x="202" y="158" text-anchor="middle" fill="#2E3444" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="500">5</text>
+  <rect x="180" y="165" width="44" height="63" rx="8" fill="url(#bar-v-l)"/>
+  <text x="202" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Thu</text>
+  <rect x="254" y="223" width="44" height="5" rx="2.5" fill="rgba(14,16,22,0.07)"/>
+  <text x="276" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Fri</text>
   <rect x="328" y="223" width="44" height="5" rx="2.5" fill="rgba(14,16,22,0.07)"/>
-  <text x="350" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Fri</text>
+  <text x="350" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Sat</text>
   <rect x="402" y="223" width="44" height="5" rx="2.5" fill="rgba(14,16,22,0.07)"/>
-  <text x="424" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Sat</text>
+  <text x="424" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Sun</text>
   <rect x="476" y="223" width="44" height="5" rx="2.5" fill="rgba(14,16,22,0.07)"/>
-  <text x="498" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Sun</text>
+  <text x="498" y="250" text-anchor="middle" fill="#858D9F" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="500">Mon</text>
 
   <!-- Right Card: Top Repositories -->
   <rect x="612.75" y="0.75" width="586.5" height="284.5" rx="20" fill="url(#ac-bg-l)" stroke="url(#ac-bd-l)" stroke-width="1.2"/>
