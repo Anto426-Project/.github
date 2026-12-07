@@ -15,7 +15,7 @@
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/section-activity-dark.svg?v=3fabedbc90" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/section-activity-light.svg?v=3fabedbc90" /><img alt="Activity" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/section-activity-dark.svg?v=3fabedbc90" width="100%" /></picture></div>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/org-activity-dark.svg?v=7b84a72064" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/org-activity-light.svg?v=7b84a72064" /><img alt="Organization Activity" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/org-activity-dark.svg?v=7b84a72064" width="100%" /></picture></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/org-activity-dark.svg?v=bb4f2c4fed" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/org-activity-light.svg?v=bb4f2c4fed" /><img alt="Organization Activity" src="https://raw.githubusercontent.com/Anto426-Project/.github/refs/heads/main/assets/org-activity-dark.svg?v=bb4f2c4fed" width="100%" /></picture></div>
 <!-- org-repos:end -->
 
 <br />
